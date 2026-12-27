@@ -1,0 +1,13 @@
+{
+  "appid": "tt0000000000000000",
+  "projectname": "haidi-wushuang",
+  "description": "海底无双大猎杀 —— 横屏割草肉鸽射击（抖音小游戏）",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": false,
+    "minified": true,
+    "newFeature": true
+  },
+  "compileType": "game"
+}
