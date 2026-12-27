@@ -1,0 +1,72 @@
+{
+  "description": "海底无双大猎杀 —— 横屏割草肉鸽射击（微信小游戏）",
+  "packOptions": {
+    "ignore": [
+      {
+        "type": "file",
+        "value": "play.html"
+      },
+      {
+        "type": "file",
+        "value": "layout_template.html"
+      },
+      {
+        "type": "file",
+        "value": "_new_ui.txt"
+      },
+      {
+        "type": "folder",
+        "value": "tools"
+      },
+      {
+        "type": "file",
+        "value": "README.md"
+      },
+      {
+        "type": "folder",
+        "value": "assets_raw"
+      },
+      {
+        "type": "folder",
+        "value": "shots"
+      },
+      {
+        "type": "file",
+        "value": "js/core.bak.js"
+      },
+      {
+        "type": "folder",
+        "value": "art"
+      },
+      {
+        "type": "suffix",
+        "value": ".log"
+      },
+      {
+        "type": "prefix",
+        "value": "shot_"
+      }
+    ]
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": false,
+    "minified": true,
+    "newFeature": true,
+    "uglifyFileName": false,
+    "checkInvalidKey": true,
+    "checkSiteMap": true,
+    "uploadWithSourceMap": false,
+    "useCompilerPlugins": false
+  },
+  "compileType": "game",
+  "libVersion": "2.32.3",
+  "appid": "wx932907e253a74d57",
+  "isGameTourist": false,
+  "projectname": "deep-sea-shooter",
+  "simulatorType": "wechat",
+  "simulatorPluginLibVersion": {},
+  "condition": {}
+}
